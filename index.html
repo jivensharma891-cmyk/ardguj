@@ -8,537 +8,298 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1674239824243701');
+fbq('init', '1870887287490192');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1674239824243701&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=1870887287490192&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-
-<!-- GUJARATI TRADER LANDING PAGE -->
 <div id="gt-landing">
-
 <style>
-#gt-landing{
---gold:#D9AD54;
---light:#F5D68F;
---bg:#08090C;
---card:#121419;
-font-family:Arial,sans-serif;
-background:var(--bg);
-color:#fff;
-width:100%;
-overflow:hidden;
-margin:0;
+#gt-landing {
+  background: #05070d;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  padding-bottom: 25px;
+  box-sizing: border-box;
 }
+#gt-landing * { box-sizing: border-box; }
 
-#gt-landing *{
-box-sizing:border-box;
+#gt-landing:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size: 42px 42px;
+  pointer-events: none;
 }
-
-#gt-landing .container{
-width:100%;
-max-width:1100px;
-margin:auto;
-padding:0 20px;
+#gt-landing .gt-content {
+  position: relative;
+  max-width: 720px;
+  margin: auto;
 }
-
-#gt-landing .gold{
-color:var(--gold);
+#gt-landing .ticker {
+  background: #101727;
+  border-bottom: 1px solid #273044;
+  padding: 15px 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #f5c542;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
-
-#gt-landing .navbar{
-padding:18px 0;
-border-bottom:1px solid #29231A;
+#gt-landing .ticker span {
+  display: inline-block;
+  animation: gt-scroll 16s linear infinite;
 }
-
-#gt-landing .nav{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:12px;
+@keyframes gt-scroll {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
 }
-
-#gt-landing .brand{
-font-size:21px;
-font-weight:900;
-color:var(--gold);
-letter-spacing:1px;
+#gt-landing .logo {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  border: 5px solid #f4bd29;
+  background: #fff;
+  color: #171717;
+  margin: 42px auto 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 30px rgba(255,190,20,.35);
 }
-
-#gt-landing .nav-tag{
-color:#ddd;
-font-size:12px;
-border:1px solid #80632F;
-padding:8px 12px;
-border-radius:30px;
-white-space:nowrap;
+#gt-landing .logo .turban {
+  font-size: 35px;
 }
-
-#gt-landing .hero{
-text-align:center;
-padding:60px 15px 55px;
-background:radial-gradient(
-ellipse at 50% 30%,
-#29200e 0%,#11100d 35%,#08090c 75%
-);
+#gt-landing .logo strong {
+  font-size: 19px;
 }
-
-#gt-landing .tag{
-display:inline-block;
-color:var(--gold);
-border:1px solid #85682F;
-padding:9px 17px;
-border-radius:30px;
-font-size:12px;
-letter-spacing:1.5px;
-margin-bottom:20px;
+#gt-landing .logo small {
+  color: #b68a16;
+  font-size: 10px;
+  font-weight: bold;
 }
-
-#gt-landing h1{
-font-size:clamp(34px,7vw,72px);
-line-height:1.1;
-margin:10px 0;
-font-weight:900;
-color:#fff;
+#gt-landing .main-title {
+  font-size: clamp(27px,5vw,42px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 20px 5px;
 }
-
-#gt-landing h1 span{
-color:var(--gold);
+#gt-landing .gold {
+  color: #f4c239;
 }
-
-#gt-landing .hero p{
-color:#C1C1C1;
-font-size:17px;
-line-height:1.8;
-max-width:650px;
-margin:20px auto;
+#gt-landing .verified {
+  color: #e9bd38;
+  letter-spacing: 5px;
+  font-size: 14px;
+  margin: 20px 0 45px;
 }
-
-#gt-landing .hero-img{
-width:100%;
-max-width:850px;
-height:320px;
-object-fit:cover;
-border-radius:16px;
-border:1px solid #715728;
-margin:20px auto 25px;
-display:block;
+#gt-landing .headline {
+  font-size: 29px;
+  line-height: 1.35;
+  font-weight: bold;
+  padding: 0 15px;
 }
-
-#gt-landing .btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-gap:10px;
-background:linear-gradient(135deg,#F7D88D,#B8862D);
-color:#101010!important;
-text-decoration:none!important;
-padding:17px 25px;
-border-radius:8px;
-font-size:16px;
-font-weight:900;
-box-shadow:0 5px 25px #c49a4140;
-transition:.3s;
-max-width:100%;
+#gt-landing .gradient-text {
+  background: linear-gradient(90deg,#54a5ff,#c06aff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
-
-#gt-landing .btn:hover{
-transform:translateY(-2px);
-box-shadow:0 8px 30px #c49a4160;
+#gt-landing .subtext {
+  color: #a7a9b4;
+  font-size: 19px;
+  margin: 13px 0 35px;
 }
-
-#gt-landing .section{
-padding:60px 0;
+#gt-landing .telegram-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: calc(100% - 50px);
+  max-width: 625px;
+  margin: 0 auto 42px;
+  padding: 23px 12px;
+  border-radius: 60px;
+  background: linear-gradient(100deg,#f02c9b,#a83df0,#3976ff);
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: clamp(17px,4vw,26px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  box-shadow: 0 0 30px rgba(203,52,255,.45);
+  transition: .3s;
 }
-
-#gt-landing .heading{
-text-align:center;
-font-size:34px;
-font-weight:900;
-margin:0 0 15px;
+#gt-landing .telegram-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 40px rgba(203,52,255,.7);
 }
-
-#gt-landing .subheading{
-text-align:center;
-color:#aaa;
-line-height:1.7;
-margin:0 auto 35px;
-max-width:650px;
+#gt-landing .telegram-icon {
+  background: white;
+  color: #4788e8;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
 }
-
-#gt-landing .grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:20px;
+#gt-landing .features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 0 25px;
 }
-
-#gt-landing .feature{
-background:linear-gradient(145deg,#191a1e,#101114);
-border:1px solid #332a1b;
-border-radius:14px;
-padding:27px 22px;
-text-align:center;
+#gt-landing .feature {
+  background: rgba(12,20,38,.95);
+  border: 1px solid #26344e;
+  border-radius: 20px;
+  padding: 20px 15px;
+  text-align: left;
+  min-height: 115px;
 }
-
-#gt-landing .feature-icon{
-font-size:35px;
-margin-bottom:15px;
+#gt-landing .feature h3 {
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin: 0 0 14px;
 }
-
-#gt-landing .feature h3{
-color:var(--gold);
-font-size:19px;
-margin:0 0 12px;
+#gt-landing .feature p {
+  color: #c6c9d2;
+  font-size: 16px;
+  margin: 0;
 }
+#gt-landing .blue h3 { color: #80b7ff; }
+#gt-landing .pink h3 { color: #ed91cb; }
+#gt-landing .green h3 { color: #59d6b0; }
+#gt-landing .yellow h3 { color: #f3c847; }
 
-#gt-landing .feature p{
-color:#aaa;
-font-size:14px;
-line-height:1.8;
-margin:0;
+#gt-landing .disclaimer {
+  margin: 45px 30px 0;
+  padding-top: 15px;
+  border-top: 1px solid #222a38;
+  color: #a5a6b0;
+  font-size: 15px;
+  line-height: 1.8;
 }
-
-#gt-landing .join-section{
-background:linear-gradient(135deg,#211a0d,#0e0e10);
-border-top:1px solid #55401e;
-border-bottom:1px solid #55401e;
-text-align:center;
-padding:55px 20px;
+#gt-landing .disclaimer strong {
+  color: #e4e4e4;
 }
-
-#gt-landing .join-section h2{
-color:var(--light);
-font-size:36px;
-line-height:1.2;
-margin:0 0 18px;
+#gt-landing .age {
+  color: #f5c542;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 12px;
 }
-
-#gt-landing .join-section p{
-color:#c4c4c4;
-line-height:1.8;
-max-width:600px;
-margin:0 auto;
+@media(max-width:480px) {
+  #gt-landing .logo {
+    width: 150px;
+    height: 150px;
+    margin-top: 35px;
+  }
+  #gt-landing .features {
+    padding: 0 15px;
+    gap: 10px;
+  }
+  #gt-landing .feature {
+    padding: 16px 12px;
+    min-height: 115px;
+  }
+  #gt-landing .feature h3 {
+    font-size: 12px;
+  }
+  #gt-landing .feature p {
+    font-size: 14px;
+  }
+  #gt-landing .disclaimer {
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 13px;
+  }
 }
-
-#gt-landing .steps{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:18px;
-}
-
-#gt-landing .step{
-padding:23px 15px;
-background:#151619;
-border-radius:12px;
-border:1px solid #30291c;
-text-align:center;
-}
-
-#gt-landing .number{
-background:var(--gold);
-color:#111;
-font-weight:900;
-width:38px;
-height:38px;
-display:flex;
-align-items:center;
-justify-content:center;
-border-radius:50%;
-margin:0 auto 14px;
-}
-
-#gt-landing .step h3{
-color:#fff;
-font-size:16px;
-}
-
-#gt-landing .step p{
-color:#aaa;
-font-size:13px;
-line-height:1.6;
-}
-
-#gt-landing .footer{
-text-align:center;
-padding:35px 15px;
-color:#888;
-font-size:12px;
-line-height:1.8;
-}
-
-#gt-landing .footer strong{
-color:var(--gold);
-}
-
-@media(max-width:700px){
-
-#gt-landing .container{
-padding:0 15px;
-}
-
-#gt-landing .navbar{
-padding:14px 0;
-}
-
-#gt-landing .nav{
-flex-direction:column;
-gap:10px;
-}
-
-#gt-landing .brand{
-font-size:18px;
-}
-
-#gt-landing .nav-tag{
-font-size:10px;
-}
-
-#gt-landing .hero{
-padding:35px 10px 40px;
-}
-
-#gt-landing h1{
-font-size:38px;
-line-height:1.12;
-}
-
-#gt-landing .hero p{
-font-size:15px;
-line-height:1.7;
-}
-
-#gt-landing .hero-img{
-height:210px;
-border-radius:12px;
-}
-
-#gt-landing .btn{
-width:100%;
-padding:17px 12px;
-font-size:15px;
-}
-
-#gt-landing .grid{
-grid-template-columns:1fr;
-gap:15px;
-}
-
-#gt-landing .steps{
-grid-template-columns:1fr;
-gap:15px;
-}
-
-#gt-landing .heading{
-font-size:27px;
-}
-
-#gt-landing .join-section h2{
-font-size:28px;
-}
-
-#gt-landing .section{
-padding:40px 0;
-}
-
-#gt-landing .feature{
-padding:24px 18px;
-}
-
-}
-
 </style>
 
-
-<!-- NAVBAR -->
-<div class="navbar">
-<div class="container nav">
-
-<div class="brand">★ GUJARATI TRADER</div>
-
-<div class="nav-tag">
-STOCK MARKET EDUCATION
+<div class="ticker">
+  <span>▲ LIVE MARKET &nbsp; ◆ INTRADAY &nbsp; ● RISK MANAGEMENT &nbsp; ◆ NIFTY & BANKNIFTY &nbsp; ▲ LEARN TRADING &nbsp;</span>
 </div>
 
-</div>
-</div>
+<div class="gt-content">
 
+  <div class="logo">
+    <div class="turban">👳</div>
+    <strong>ગુજરાતી</strong>
+    <strong style="color:#21834b">TRADERS</strong>
+    <small>● ધંધો શેર બજાર ગુજરાતીની ●</small>
+  </div>
 
-<!-- HERO SECTION -->
-<section class="hero">
+  <div class="main-title">
+    <span class="gold">◆</span> GUJARATI TRADERS <span class="gold">◆</span>
+  </div>
 
-<div class="container">
+  <div class="verified">──── VERIFIED COMMUNITY ────</div>
 
-<div class="tag">
-WELCOME TO GUJARATI TRADER
-</div>
+  <div class="headline">
+    Educational Stock Market<br>
+    <span class="gradient-text">Learning Community</span>
+  </div>
 
-<h1>
-TRADE SMARTER.<br>
-<span>LEARN BETTER.</span>
-</h1>
+  <div class="subtext">
+    Market Analysis &amp; Education
+  </div>
 
-<p>
-Explore stock market concepts, technical analysis,
-market insights and trading education in Gujarati.
-Start your learning journey with us.
-</p>
+  <!-- TELEGRAM LINK CHANGE HERE -->
+  <a class="telegram-btn"
+     href="https://t.me/+ig-uwhKD2eE1NmM1"
+     target="_blank"
+     rel="noopener">
+    JOIN OUR TELEGRAM
+    <span class="telegram-icon">➤</span>
+  </a>
 
-<img class="hero-img"
-src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=85"
-alt="Stock Market Trading Chart"
-loading="lazy">
+  <div class="features">
 
-<!-- ONLY ONE TELEGRAM JOIN BUTTON -->
-<a class="btn"
-href="https://t.me/+ig-uwhKD2eE1NmM1"
-target="_blank"
-rel="noopener">
+    <div class="feature blue">
+      <h3>☑ NIFTY &amp; BANKNIFTY</h3>
+      <p>Chart Reading Skills</p>
+    </div>
 
-✈ JOIN TELEGRAM CHANNEL
+    <div class="feature pink">
+      <h3>☑ INTRADAY</h3>
+      <p>Daily Market Practice</p>
+    </div>
 
-</a>
+    <div class="feature green">
+      <h3>☑ RISK MGMT</h3>
+      <p>Psychology &amp; Discipline</p>
+    </div>
 
-<p style="font-size:12px;color:#888;margin-top:15px">
-Free Market Learning • Gujarati Language
-</p>
+    <div class="feature yellow">
+      <h3>☑ LEARNING SUPPORT</h3>
+      <p>Doubt Sessions</p>
+    </div>
 
-</div>
-</section>
+  </div>
 
+  <div class="disclaimer">
+    <strong>Risk Disclaimer:</strong>
+    All content provided here is for educational purposes only.
+    We are not SEBI registered analysts. This is not financial
+    advice, stock recommendation or tip. Stock market investments
+    are subject to market risks. Please consult your financial
+    advisor before taking any investment decision.
 
-<!-- FEATURES -->
-<section class="section">
-
-<div class="container">
-
-<h2 class="heading">
-WHAT YOU WILL <span class="gold">LEARN</span>
-</h2>
-
-<p class="subheading">
-Build your stock market knowledge with educational
-content and market analysis.
-</p>
-
-<div class="grid">
-
-<div class="feature">
-<div class="feature-icon">📊</div>
-<h3>Technical Analysis</h3>
-<p>
-Understand charts, indicators, support,
-resistance and price action.
-</p>
-</div>
-
-<div class="feature">
-<div class="feature-icon">📈</div>
-<h3>Market Insights</h3>
-<p>
-Explore educational market updates
-and important market concepts.
-</p>
-</div>
-
-<div class="feature">
-<div class="feature-icon">🎯</div>
-<h3>Trading Knowledge</h3>
-<p>
-Learn trading strategies, discipline
-and risk management concepts.
-</p>
-</div>
+    <div class="age">18+ only.</div>
+  </div>
 
 </div>
 </div>
-</section>
-
-
-<!-- JOIN INFO - NO EXTRA BUTTON -->
-<section class="join-section">
-
-<div class="container">
-
-<div class="tag">
-YOUR TRADING LEARNING JOURNEY
-</div>
-
-<h2>GUJARATI TRADER</h2>
-
-<p>
-Connect with our Telegram community to explore
-stock market education, trading knowledge
-and market-related updates.
-Learn technical analysis, market concepts
-and trading discipline in Gujarati.
-</p>
-
-</div>
-</section>
-
-
-<!-- HOW IT WORKS -->
-<section class="section">
-
-<div class="container">
-
-<h2 class="heading">
-HOW TO <span class="gold">JOIN?</span>
-</h2>
-
-<p class="subheading">
-Start in three simple steps.
-</p>
-
-<div class="steps">
-
-<div class="step">
-<div class="number">01</div>
-<h3>Click Join Button</h3>
-<p>Tap the Telegram joining button above.</p>
-</div>
-
-<div class="step">
-<div class="number">02</div>
-<h3>Open Telegram</h3>
-<p>Visit our official Telegram channel.</p>
-</div>
-
-<div class="step">
-<div class="number">03</div>
-<h3>Join Community</h3>
-<p>Join and explore educational content.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-
-<!-- DISCLAIMER -->
-<section class="footer">
-
-<div class="container">
-
-<strong>GUJARATI TRADER</strong>
-
-<p>
-Disclaimer: This channel is intended for educational
-and informational purposes only. Stock market
-investments are subject to market risks. No returns
-or profits are guaranteed. Please consult a SEBI
-registered investment adviser before making
-investment decisions. Do your own research.
-</p>
-
-<p>
-© 2026 Gujarati Trader. All Rights Reserved.
-</p>
-
-</div>
-</section>
-
-</div>
-<!-- END GUJARATI TRADER -->
