@@ -15,288 +15,106 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=2170507587166127&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<div id="gt-landing">
-<style>
-#gt-landing {
-  background: #05070d;
-  color: #fff;
-  font-family: Arial, sans-serif;
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-  text-align: center;
-  padding-bottom: 25px;
-  box-sizing: border-box;
-}
-#gt-landing * { box-sizing: border-box; }
 
-#gt-landing:before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
-  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-  background-size: 42px 42px;
-  pointer-events: none;
+/* FULL SCREEN MOBILE FIX */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-height: 100%;
 }
-#gt-landing .gt-content {
-  position: relative;
-  max-width: 720px;
-  margin: auto;
-}
-#gt-landing .ticker {
-  background: #101727;
-  border-bottom: 1px solid #273044;
-  padding: 15px 8px;
-  overflow: hidden;
-  white-space: nowrap;
-  color: #f5c542;
-  font-size: 14px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-#gt-landing .ticker span {
-  display: inline-block;
-  animation: gt-scroll 16s linear infinite;
-}
-@keyframes gt-scroll {
-  from { transform: translateX(100%); }
-  to { transform: translateX(-100%); }
-}
-#gt-landing .logo {
-  width: 165px;
-  height: 165px;
-  border-radius: 50%;
-  border: 5px solid #f4bd29;
-  background: #fff;
-  color: #171717;
-  margin: 42px auto 30px;
+
+#gt-landing {
+  width: 100% !important;
+  min-height: 100vh !important;
+  min-height: 100svh !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding-bottom: 25px;
+  overflow-x: hidden !important;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 30px rgba(255,190,20,.35);
 }
-#gt-landing .logo .turban {
-  font-size: 35px;
-}
-#gt-landing .logo strong {
-  font-size: 19px;
-}
-#gt-landing .logo small {
-  color: #b68a16;
-  font-size: 10px;
-  font-weight: bold;
-}
-#gt-landing .main-title {
-  font-size: clamp(27px,5vw,42px);
-  font-weight: 900;
-  letter-spacing: 2px;
-  margin: 20px 5px;
-}
-#gt-landing .gold {
-  color: #f4c239;
-}
-#gt-landing .verified {
-  color: #e9bd38;
-  letter-spacing: 5px;
-  font-size: 14px;
-  margin: 20px 0 45px;
-}
-#gt-landing .headline {
-  font-size: 29px;
-  line-height: 1.35;
-  font-weight: bold;
-  padding: 0 15px;
-}
-#gt-landing .gradient-text {
-  background: linear-gradient(90deg,#54a5ff,#c06aff);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-#gt-landing .subtext {
-  color: #a7a9b4;
-  font-size: 19px;
-  margin: 13px 0 35px;
-}
-#gt-landing .telegram-btn {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-  width: calc(100% - 50px);
-  max-width: 625px;
-  margin: 0 auto 42px;
-  padding: 23px 12px;
-  border-radius: 60px;
-  background: linear-gradient(100deg,#f02c9b,#a83df0,#3976ff);
-  color: #fff !important;
-  text-decoration: none !important;
-  font-size: clamp(17px,4vw,26px);
-  font-weight: 900;
-  letter-spacing: 2px;
-  box-shadow: 0 0 30px rgba(203,52,255,.45);
-  transition: .3s;
-}
-#gt-landing .telegram-btn:hover {
-  transform: scale(1.03);
-  box-shadow: 0 0 40px rgba(203,52,255,.7);
-}
-#gt-landing .telegram-icon {
-  background: white;
-  color: #4788e8;
-  border-radius: 50%;
-  width: 38px;
-  height: 38px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 22px;
-}
-#gt-landing .features {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-  padding: 0 25px;
-}
-#gt-landing .feature {
-  background: rgba(12,20,38,.95);
-  border: 1px solid #26344e;
-  border-radius: 20px;
-  padding: 20px 15px;
-  text-align: left;
-  min-height: 115px;
-}
-#gt-landing .feature h3 {
-  font-size: 15px;
-  letter-spacing: 1px;
-  margin: 0 0 14px;
-}
-#gt-landing .feature p {
-  color: #c6c9d2;
-  font-size: 16px;
-  margin: 0;
-}
-#gt-landing .blue h3 { color: #80b7ff; }
-#gt-landing .pink h3 { color: #ed91cb; }
-#gt-landing .green h3 { color: #59d6b0; }
-#gt-landing .yellow h3 { color: #f3c847; }
 
-#gt-landing .disclaimer {
-  margin: 45px 30px 0;
-  padding-top: 15px;
-  border-top: 1px solid #222a38;
-  color: #a5a6b0;
-  font-size: 15px;
-  line-height: 1.8;
+#gt-landing .gt-content {
+  width: 100% !important;
+  max-width: 720px;
+  margin: 0 auto;
+  flex: 1;
 }
-#gt-landing .disclaimer strong {
-  color: #e4e4e4;
-}
-#gt-landing .age {
-  color: #f5c542;
-  font-weight: bold;
-  font-size: 18px;
-  margin-top: 12px;
-}
-@media(max-width:480px) {
-  #gt-landing .logo {
-    width: 150px;
-    height: 150px;
-    margin-top: 35px;
+
+/* MOBILE SCREEN OPTIMIZATION */
+@media (max-width: 480px) {
+  #gt-landing {
+    min-height: 100vh !important;
+    min-height: 100svh !important;
   }
+
+  #gt-landing .logo {
+    width: 125px;
+    height: 125px;
+    margin: 25px auto 20px;
+  }
+
+  #gt-landing .main-title {
+    font-size: 25px;
+    letter-spacing: 1px;
+  }
+
+  #gt-landing .verified {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 15px 0 25px;
+  }
+
+  #gt-landing .headline {
+    font-size: 23px;
+  }
+
+  #gt-landing .subtext {
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+
+  #gt-landing .telegram-btn {
+    width: calc(100% - 40px);
+    padding: 17px 10px;
+    margin-bottom: 25px;
+    font-size: 17px;
+  }
+
+  #gt-landing .telegram-icon {
+    width: 30px;
+    height: 30px;
+  }
+
   #gt-landing .features {
     padding: 0 15px;
     gap: 10px;
   }
+
   #gt-landing .feature {
-    padding: 16px 12px;
-    min-height: 115px;
+    min-height: 90px;
+    padding: 13px 10px;
+    border-radius: 13px;
   }
+
   #gt-landing .feature h3 {
+    font-size: 11px;
+    margin-bottom: 9px;
+  }
+
+  #gt-landing .feature p {
     font-size: 12px;
   }
-  #gt-landing .feature p {
-    font-size: 14px;
-  }
+
   #gt-landing .disclaimer {
-    margin-left: 20px;
-    margin-right: 20px;
-    font-size: 13px;
+    margin: 25px 15px 0;
+    font-size: 12px;
+    line-height: 1.7;
   }
 }
-</style>
 
-<div class="ticker">
-  <span>▲ LIVE MARKET &nbsp; ◆ INTRADAY &nbsp; ● RISK MANAGEMENT &nbsp; ◆ NIFTY & BANKNIFTY &nbsp; ▲ LEARN TRADING &nbsp;</span>
-</div>
-
-<div class="gt-content">
-
-  <div class="logo">
-    <div class="turban">👳</div>
-    <strong>ગુજરાતી</strong>
-    <strong style="color:#21834b">TRADERS</strong>
-    <small>● ધંધો શેર બજાર ગુજરાતીની ●</small>
-  </div>
-
-  <div class="main-title">
-    <span class="gold">◆</span> GUJARATI TRADERS <span class="gold">◆</span>
-  </div>
-
-  <div class="verified">──── VERIFIED COMMUNITY ────</div>
-
-  <div class="headline">
-    Educational Stock Market<br>
-    <span class="gradient-text">Learning Community</span>
-  </div>
-
-  <div class="subtext">
-    Market Analysis &amp; Education
-  </div>
-
-  <!-- TELEGRAM LINK CHANGE HERE -->
-  <a class="telegram-btn"
-     href="https://t.me/+ig-uwhKD2eE1NmM1"
-     target="_blank"
-     rel="noopener">
-    JOIN OUR TELEGRAM
-    <span class="telegram-icon">➤</span>
-  </a>
-
-  <div class="features">
-
-    <div class="feature blue">
-      <h3>☑ NIFTY &amp; BANKNIFTY</h3>
-      <p>Chart Reading Skills</p>
-    </div>
-
-    <div class="feature pink">
-      <h3>☑ INTRADAY</h3>
-      <p>Daily Market Practice</p>
-    </div>
-
-    <div class="feature green">
-      <h3>☑ RISK MGMT</h3>
-      <p>Psychology &amp; Discipline</p>
-    </div>
-
-    <div class="feature yellow">
-      <h3>☑ LEARNING SUPPORT</h3>
-      <p>Doubt Sessions</p>
-    </div>
-
-  </div>
-
-  <div class="disclaimer">
-    <strong>Risk Disclaimer:</strong>
-    All content provided here is for educational purposes only.
-    We are not SEBI registered analysts. This is not financial
-    advice, stock recommendation or tip. Stock market investments
-    are subject to market risks. Please consult your financial
-    advisor before taking any investment decision.
 
     <div class="age">18+ only.</div>
   </div>
