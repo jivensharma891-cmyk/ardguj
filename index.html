@@ -16,104 +16,387 @@ src="https://www.facebook.com/tr?id=2170507587166127&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-/* FULL SCREEN MOBILE FIX */
-html, body {
-  margin: 0 !important;
-  padding: 0 !important;
-  width: 100% !important;
-  min-height: 100%;
+<div id="gt-landing">
+
+<style>
+#gt-landing,
+#gt-landing * {
+  box-sizing: border-box;
 }
 
 #gt-landing {
-  width: 100% !important;
-  min-height: 100vh !important;
-  min-height: 100svh !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding-bottom: 25px;
-  overflow-x: hidden !important;
-  display: flex;
-  flex-direction: column;
+  background: #05070d;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 22px;
+  margin: 0;
+}
+
+#gt-landing:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size: 42px 42px;
+  pointer-events: none;
 }
 
 #gt-landing .gt-content {
-  width: 100% !important;
+  position: relative;
+  width: 100%;
   max-width: 720px;
-  margin: 0 auto;
-  flex: 1;
+  margin: auto;
 }
 
-/* MOBILE SCREEN OPTIMIZATION */
-@media (max-width: 480px) {
-  #gt-landing {
-    min-height: 100vh !important;
-    min-height: 100svh !important;
-  }
+/* TICKER */
+#gt-landing .ticker {
+  background: #101727;
+  border-bottom: 1px solid #273044;
+  padding: 12px 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #f5c542;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
 
+#gt-landing .ticker span {
+  display: inline-block;
+  animation: gt-scroll 18s linear infinite;
+}
+
+@keyframes gt-scroll {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+/* LOGO */
+#gt-landing .logo {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  border: 4px solid #f4bd29;
+  background: #fff;
+  color: #171717;
+  margin: 25px auto 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 26px rgba(255,190,20,.32);
+}
+
+#gt-landing .turban {
+  font-size: 29px;
+}
+
+#gt-landing .logo strong {
+  font-size: 16px;
+}
+
+#gt-landing .logo small {
+  color: #b68a16;
+  font-size: 8px;
+  font-weight: bold;
+}
+
+/* TITLE */
+#gt-landing .main-title {
+  font-size: clamp(22px,5vw,37px);
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  margin: 8px 5px 12px;
+}
+
+#gt-landing .gold {
+  color: #f4c239;
+}
+
+#gt-landing .verified {
+  color: #e9bd38;
+  letter-spacing: 3px;
+  font-size: 10px;
+  margin: 8px 0 25px;
+}
+
+#gt-landing .headline {
+  font-size: clamp(21px,4.5vw,27px);
+  line-height: 1.35;
+  font-weight: bold;
+  padding: 0 12px;
+}
+
+#gt-landing .gradient-text {
+  background: linear-gradient(90deg,#54a5ff,#c06aff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#gt-landing .subtext {
+  color: #a7a9b4;
+  font-size: 15px;
+  margin: 9px 0 23px;
+}
+
+/* TELEGRAM BUTTON */
+#gt-landing .telegram-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: calc(100% - 40px);
+  max-width: 560px;
+  margin: 0 auto 25px;
+  padding: 16px 12px;
+  border-radius: 60px;
+  background: linear-gradient(100deg,#f02c9b,#a83df0,#3976ff);
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: clamp(16px,4vw,22px);
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  box-shadow: 0 0 26px rgba(203,52,255,.38);
+}
+
+#gt-landing .telegram-icon {
+  background: #fff;
+  color: #4788e8;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+}
+
+/* FEATURES */
+#gt-landing .features {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px;
+  padding: 0 15px;
+}
+
+#gt-landing .feature {
+  background: rgba(12,20,38,.95);
+  border: 1px solid #26344e;
+  border-radius: 14px;
+  padding: 14px 11px;
+  text-align: left;
+  min-height: 88px;
+}
+
+#gt-landing .feature h3 {
+  font-size: 11px;
+  letter-spacing: .5px;
+  margin: 0 0 9px;
+}
+
+#gt-landing .feature p {
+  color: #c6c9d2;
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+#gt-landing .blue h3 { color: #80b7ff; }
+#gt-landing .pink h3 { color: #ed91cb; }
+#gt-landing .green h3 { color: #59d6b0; }
+#gt-landing .yellow h3 { color: #f3c847; }
+
+/* DISCLAIMER */
+#gt-landing .disclaimer {
+  width: calc(100% - 40px);
+  max-width: 570px;
+  margin: 25px auto 0;
+  padding-top: 13px;
+  border-top: 1px solid #222a38;
+  color: #a5a6b0;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+#gt-landing .disclaimer strong {
+  color: #e4e4e4;
+}
+
+#gt-landing .age {
+  color: #f5c542;
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* SMALL MOBILE */
+@media(max-width:380px) {
   #gt-landing .logo {
-    width: 125px;
-    height: 125px;
-    margin: 25px auto 20px;
-  }
-
-  #gt-landing .main-title {
-    font-size: 25px;
-    letter-spacing: 1px;
+    width: 118px;
+    height: 118px;
+    margin-top: 20px;
   }
 
   #gt-landing .verified {
-    font-size: 10px;
-    letter-spacing: 3px;
-    margin: 15px 0 25px;
-  }
-
-  #gt-landing .headline {
-    font-size: 23px;
-  }
-
-  #gt-landing .subtext {
-    font-size: 15px;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
   }
 
   #gt-landing .telegram-btn {
-    width: calc(100% - 40px);
-    padding: 17px 10px;
-    margin-bottom: 25px;
-    font-size: 17px;
-  }
-
-  #gt-landing .telegram-icon {
-    width: 30px;
-    height: 30px;
-  }
-
-  #gt-landing .features {
-    padding: 0 15px;
-    gap: 10px;
+    margin-bottom: 20px;
   }
 
   #gt-landing .feature {
-    min-height: 90px;
-    padding: 13px 10px;
-    border-radius: 13px;
+    padding: 12px 9px;
   }
 
   #gt-landing .feature h3 {
-    font-size: 11px;
-    margin-bottom: 9px;
+    font-size: 10px;
   }
 
   #gt-landing .feature p {
-    font-size: 12px;
+    font-size: 11px;
+  }
+}
+
+/* TABLET & DESKTOP */
+@media(min-width:600px) {
+  #gt-landing .logo {
+    width: 150px;
+    height: 150px;
+    margin-top: 35px;
+  }
+
+  #gt-landing .features {
+    gap: 14px;
+    padding: 0 25px;
+  }
+
+  #gt-landing .feature {
+    padding: 18px 15px;
+    min-height: 105px;
+  }
+
+  #gt-landing .feature h3 {
+    font-size: 13px;
+  }
+
+  #gt-landing .feature p {
+    font-size: 14px;
   }
 
   #gt-landing .disclaimer {
-    margin: 25px 15px 0;
-    font-size: 12px;
-    line-height: 1.7;
+    font-size: 14px;
+    margin-top: 32px;
   }
 }
+</style>
+
+<!-- TICKER -->
+<div class="ticker">
+<span>
+▲ LIVE MARKET &nbsp; ◆ INTRADAY &nbsp;
+● RISK MANAGEMENT &nbsp; ◆ NIFTY &amp; BANKNIFTY &nbsp;
+▲ LEARN TRADING &nbsp;
+</span>
+</div>
+
+<div class="gt-content">
+
+<!-- LOGO -->
+<div class="logo">
+  <div class="turban">👳</div>
+  <strong>ગુજરાતી</strong>
+  <strong style="color:#21834b">TRADERS</strong>
+  <small>● ધંધો શેર બજાર ગુજરાતીની ●</small>
+</div>
+
+<!-- MAIN TITLE -->
+<div class="main-title">
+<span class="gold">◆</span>
+GUJARATI TRADERS
+<span class="gold">◆</span>
+</div>
+
+<div class="verified">
+──── VERIFIED COMMUNITY ────
+</div>
+
+<!-- HEADLINE -->
+<div class="headline">
+Educational Stock Market<br>
+<span class="gradient-text">
+Learning Community
+</span>
+</div>
+
+<div class="subtext">
+Market Analysis &amp; Education
+</div>
+
+<!-- TELEGRAM BUTTON -->
+<a class="telegram-btn"
+href="https://t.me/+ig-uwhKD2eE1NmM1"
+target="_blank"
+rel="noopener noreferrer">
+
+JOIN OUR TELEGRAM
+
+<span class="telegram-icon">➤</span>
+</a>
+
+<!-- FEATURES -->
+<div class="features">
+
+<div class="feature blue">
+<h3>☑ NIFTY &amp; BANKNIFTY</h3>
+<p>Chart Reading Skills</p>
+</div>
+
+<div class="feature pink">
+<h3>☑ INTRADAY</h3>
+<p>Daily Market Practice</p>
+</div>
+
+<div class="feature green">
+<h3>☑ RISK MGMT</h3>
+<p>Psychology &amp; Discipline</p>
+</div>
+
+<div class="feature yellow">
+<h3>☑ LEARNING SUPPORT</h3>
+<p>Doubt Sessions</p>
+</div>
+
+</div>
+
+<!-- DISCLAIMER -->
+<div class="disclaimer">
+
+<strong>Risk Disclaimer:</strong>
+
+All content provided here is for educational purposes only.
+We are not SEBI registered analysts. This is not financial
+advice, stock recommendation or tip. Stock market investments
+are subject to market risks. Please consult your financial
+advisor before taking any investment decision.
+
+<div class="age">18+ only.</div>
+
+</div>
+
+</div>
+</div>
+
+
 
 
     <div class="age">18+ only.</div>
